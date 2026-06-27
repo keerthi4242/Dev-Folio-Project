@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <title>DevFolio</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#skills">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#projects">Project</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid mt-3">
+    <div class="row">
+
+        <div class="col-md-6 ps-4 pt-2">
+            <h4 class="fw-bold border-bottom border-primary  pb-2 projects" id="about">ABOUT ME</h4>
+            <section id="hero" class="container">
+
+<div class="row align-items-center">
+
+    <div class="col-md-8">
+        <h1 class="fw-bold">
+            Hi, I'm Keerthi Challa
+        </h1>
+
+        <h3 class="text-primary">
+            Full Stack Web Developer
+        </h3>
+
+        <p class="para">
+            Passionate Full Stack Web Developer with a strong foundation in Java, Spring Boot, and modern web technologies. Skilled in building responsive web applications, designing RESTful APIs, and working with relational databases. Dedicated to creating scalable, user-friendly solutions while continuously learning and improving technical expertise.
+        </p>
+
+    </div>
+
+
+    <div class="col-md-4 text-center">
+
+        <img src="photo.jpeg"
+             class="img-fluid rounded-circle"
+             width="250"
+             height="250"
+             alt="Keerthi Profile">
+
+    </div>
+
+</div>
+
+</section>
+             <h4 class="fw-bold border-bottom border-primary pb-2 projects" id="skills">SKILLS</h4><br>
+                   <h5>Programming Languages</h5>
+                   <span class="badge text-bg-secondary">Java</span>
+                    <span class="badge text-bg-secondary">JavaScript</span>
+                    <h5>Frontend Development</h5>
+                   <span class="badge text-bg-secondary" >HTML</span>
+               <span class="badge text-bg-secondary" >CSS</span>
+             <span class="badge text-bg-secondary" >Bootstrap</span>
+                     <h5>Backend Development</h5>
+                <span class="badge text-bg-secondary">Spring Boot</span>
+            <span class="badge text-bg-secondary">REST APIs</span>
+                <span class="badge text-bg-secondary">Spring Data JPA</span>
+            <span class="badge text-bg-secondary">Hibernate</span>
+             <h5>Database</h5>
+           <span class="badge text-bg-secondary">MySQL</span>
+            <h5>Tools</h5>
+             <span class="badge text-bg-secondary">Git</span>
+              <span class="badge text-bg-secondary">GitHub</span>
+               <span class="badge text-bg-secondary">Postman</span>
+                <span class="badge text-bg-secondary">Vs Code</span>
+                 <span class="badge text-bg-secondary">intelliJ IDEA</span>
+                 <section id="contact" class="my-3">
+  <h4 class="fw-bold border-bottom border-primary pb-2 projects" id="contact">CONTACT</h4>
+  <div class="card shadow-sm p-4">
+    <form id="contactForm">
+    <div class="mb-3 mt-2">
+<label class="form-label">Name</label>
+<input type="text" id="name" class="form-control">
+<small id="nameError" class="text-danger"></small>
+</div>
+    
+    <div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" id="email" class="form-control">
+<small id="emailError" class="text-danger"></small>
+</div>
+<div class="mb-3">
+    <label class="form-label">Phone Number</label>
+    <input type="tel" id="phone" class="form-control">
+    <small id="phoneError" class="text-danger"></small>
+</div>
+<div class="mb-3">
+<label class="form-label">Message</label>
+<textarea id="message" class="form-control"></textarea>
+<small id="messageError" class="text-danger"></small>
+</div>
+<button type="submit" class="btn btn-primary">
+Send Message
+</button>
+
+<p id="success" class="text-success mt-3"></p>
+</form>
+  <div class="d-flex gap-2">
+    <a href="https://github.com/keerthi4242" target="_blank" class="btn btn-dark">
+        <i class="bi bi-github"></i> GitHub
+    </a>
+
+    <a href="https://linkedin.com/in/challa-keeerthi-2a482b281" target="_blank" class="btn btn-primary">
+        <i class="bi bi-linkedin"></i> LinkedIn
+    </a>
+</div>
+  </div>
+</section>
+          </div>
+
+        <div class="col-md-6">
+             <h4 class="fw-bold border-bottom border-primary pb-2 mt-1 projects">PROJECTS</h4>
+             <div class="row">
+        <div class="col-12 mb-3">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title head">Expense Tracker</h5>
+        <p class="small fw-semibold text-primary">
+    Java • Spring Boot • Spring Data JPA • MySQL • HTML • CSS • JavaScript
+</p>
+        <p class="card-text para">Designed to simplify personal finance management by enabling users to record, categorize, and analyze their financial transactions. The application offers a structured approach to expense tracking, helping users maintain better financial discipline and visibility.
+
+</p>
+        <a href="https://github.com/keerthi4242/expense-tracker-fullstack" target="_blank" class="btn btn-dark">
+    <i class="bi bi-github"></i> Code
+</a>
+      </div>
+    </div>
+  </div>   
+   <div class="col-12 mb-3">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title head">Student Management System</h5>
+            <p class="small fw-semibold text-primary">
+    Java • Spring Boot • Spring Data JPA • MySQL • HTML • CSS • JavaScript
+</p>
+        <p class="card-text para">A web-based application designed to streamline student record management through an intuitive and user-friendly interface. The system allows users to add, update, view, and delete student information efficiently while ensuring organized data management. It simplifies administrative tasks and provides a seamless experience for managing student records.
+
+</p>
+           <a href="https://github.com/keerthi4242/Student_Management_System" target="_blank" class="btn btn-dark">
+    <i class="bi bi-github"></i>Code
+</a>
+      </div>
+    </div>
+  </div> 
+  
+           <div class="col-12">
+             <div class="card">
+      <div class="card-body">
+        <h5 class="card-title head">Weather App</h5>
+            <p class="small fw-semibold text-primary">
+           • HTML • CSS • JavaScript
+</p>
+        <p class="card-text para">Developed a responsive Weather App using HTML, CSS, and JavaScript that enables users to search for any city and view real-time weather information. The application fetches data from a weather API and displays details such as temperature, humidity, wind speed, and weather conditions through a clean and user-friendly interface.
+
+</p>
+           <a href="https://github.com/keerthi4242/WeatherApp" target="_blank" class="btn btn-dark">
+    <i class="bi bi-github"></i>Code
+</a>
+      </div>
+    </div>
+          </div>    
+</div>
+        </div>
+
+    </div>
+</div>
+<script src="script.js">
+</script>
+<footer class="text-center p-3">
+    © 2026 | Keerthi Challa  |  Dev-Folio 
+</footer>
+</body>
+</html>
